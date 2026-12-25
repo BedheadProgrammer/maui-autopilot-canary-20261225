@@ -1,1 +1,1 @@
-public static class A { public const string V = "base"; }
+public static class A { public const string V = "main"; }
